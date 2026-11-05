@@ -30,29 +30,31 @@ As **Secretary**, the primary responsibility is to maintain all club records, ma
 ├── About US/
 │   ├── toastmasters-683S-secretary-A4.pdf
 │   └── toastmasters-683S-secretary-letter-size.pdf
-├── Term 2026-27/
-│   ├── First ExCom meet MoM - 2026-27.pdf
-│   ├── Second ExCom meet MoM - 2026-27.pdf
-│   ├── ExCom Meeting 3 MoM - 2026-27.pdf
-│   ├── FOURTH EXCOM MEET MOM - 2026-27.pdf
-│   ├── FIFTH EXCOM MEET MOM 2026-27.pdf
-│   └── ExCom Meeting - 6 MOM.pdf
+├── Fall Term 2026-27/
+│   ├── ExCom Meeting 1 MoM.pdf
+│   ├── ExCom Meeting 2 MoM.pdf
+│   ├── ExCom Meeting 3 MoM.pdf
+│   ├── ExCom Meeting 4 MoM.pdf
+│   ├── ExCom Meeting 5 MoM.pdf
+│   ├── ExCom Meeting 6 MOM.pdf
+│   └── ExCom Meeting 7 MoM.pdf
 ├── .gitignore
 └── README.md
 ```
 
 ---
 
-## 📑 Term 2026–27 ExCom Minutes of Meetings
+## 📑 Fall Term 2026–27 ExCom Minutes of Meetings
 
 | Meeting | Document | Format |
 |:---|:---|:---:|
-| **ExCom Meeting 1** | `First ExCom meet MoM - 2026-27.pdf` | PDF |
-| **ExCom Meeting 2** | `Second ExCom meet MoM - 2026-27.pdf` | PDF |
-| **ExCom Meeting 3** | `ExCom Meeting 3 MoM - 2026-27.pdf` | PDF |
-| **ExCom Meeting 4** | `FOURTH EXCOM MEET MOM - 2026-27.pdf` | PDF |
-| **ExCom Meeting 5** | `FIFTH EXCOM MEET MOM 2026-27.pdf` | PDF |
-| **ExCom Meeting 6** | `ExCom Meeting - 6 MOM.pdf` | PDF |
+| **ExCom Meeting 1** | `ExCom Meeting 1 MoM.pdf` | PDF |
+| **ExCom Meeting 2** | `ExCom Meeting 2 MoM.pdf` | PDF |
+| **ExCom Meeting 3** | `ExCom Meeting 3 MoM.pdf` | PDF |
+| **ExCom Meeting 4** | `ExCom Meeting 4 MoM.pdf` | PDF |
+| **ExCom Meeting 5** | `ExCom Meeting 5 MoM.pdf` | PDF |
+| **ExCom Meeting 6** | `ExCom Meeting 6 MOM.pdf` | PDF |
+| **ExCom Meeting 7** | `ExCom Meeting 7 MoM.pdf` | PDF |
 
 ---
 

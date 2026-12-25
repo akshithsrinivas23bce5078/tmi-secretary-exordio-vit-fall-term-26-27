@@ -1,7 +1,9 @@
 # Exordio Toastmasters Club (VIT) — Secretary Repository
 ### Executive Committee (ExCom) Minutes of Meetings | Fall Term 2026–27
 
-Welcome to the official repository for the **Secretary of Exordio Toastmasters Club, VIT (Fall Term 2026–27)**. This repository serves as a centralized archive for official Executive Committee (ExCom) Minutes of Meetings (MoM), club records, and leadership governance documentation.
+Welcome to the official **Exordio Vault of ExCom Meets** for the **Secretary of Exordio Toastmasters Club, VIT (Fall Term 2026–27)**. This repository serves as a centralized archive for official Executive Committee (ExCom) Minutes of Meetings (MoM), club records, and leadership governance documentation.
+
+> **Note for the Incoming Secretary:** Follow the same standards, format, and record-keeping discipline established by the outgoing Secretary—and strive to raise the bar even higher by improving upon them.
 
 ---
 
@@ -10,11 +12,11 @@ Welcome to the official repository for the **Secretary of Exordio Toastmasters C
 As **Secretary**, the primary responsibility is to maintain all club records, manage club files, handle club correspondence, and accurately record minutes of each club and executive committee meeting. The Secretary also manages membership records, keeps officer lists current with Toastmasters International, and upholds standard parliamentary procedures.
 
 ### Core Responsibilities
-- **Meeting Minutes:** Record and document detailed minutes at all club and Executive Committee meetings.
-- **Records & Archive Management:** Systematically organize, maintain, and archive club documents and historical records.
-- **Membership & Rosters:** Maintain and distribute rosters of current paid members, keeping the club officer list current with Toastmasters International.
-- **Parliamentary Compliance:** Understand and uphold basic parliamentary procedures and standard Toastmasters guidelines.
-- **Correspondence & Logistics:** Handle club correspondence, remain current with the *Leader Letter*, and order club supplies as needed.
+- **Meeting Minutes:** Record and document detailed minutes at all club and Executive Committee (ExCom) meetings—capturing attendance/quorum, agenda items, decisions, action items, and key moments using a consistent, prescribed format.
+- **Records & Archive Management:** Systematically organize, maintain, and archive club documents, historical records, and governance documentation to ensure smooth handovers between outgoing and incoming ExCom teams.
+- **Membership & Rosters:** Maintain and distribute rosters of current paid members, and keep the club officer list current with Toastmasters International.
+- **Club Operations & Leadership Support:** Handle club correspondence, remain current with the *Leader Letter*, order club supplies as needed, help reduce the Treasurer's workload, and assist the Vice President Education (VPE)—including managing Base Camp Manager responsibilities and providing club reports when the President and VPE are unavailable.
+- **Parliamentary Compliance:** Understand and uphold basic parliamentary procedures and standard Toastmasters International guidelines.
 
 ### Skills Developed
 - **Organization & Record Maintenance:** Managing official documentation and systematic record-keeping.

@@ -39,7 +39,8 @@ As **Secretary**, the primary responsibility is to maintain all club records, ma
 │   ├── ExCom Meeting 4 MoM.pdf
 │   ├── ExCom Meeting 5 MoM.pdf
 │   ├── ExCom Meeting 6 MOM.pdf
-│   └── ExCom Meeting 7 MoM.pdf
+│   ├── ExCom Meeting 7 MoM.pdf
+│   └── ExCom Meeting 8 MoM - Last Excom Meet for Jun-Dec 2026.pdf
 ├── .gitignore
 └── README.md
 ```
@@ -57,6 +58,7 @@ As **Secretary**, the primary responsibility is to maintain all club records, ma
 | **ExCom Meeting 5** | `ExCom Meeting 5 MoM.pdf` | PDF |
 | **ExCom Meeting 6** | `ExCom Meeting 6 MOM.pdf` | PDF |
 | **ExCom Meeting 7** | `ExCom Meeting 7 MoM.pdf` | PDF |
+| **ExCom Meeting 8** | `ExCom Meeting 8 MoM - Last Excom Meet for Jun-Dec 2026.pdf` | PDF |
 
 ---
 
